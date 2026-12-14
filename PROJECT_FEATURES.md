@@ -40,3 +40,41 @@ email, phone number, and password to book and
 
 manage car services.
 
+
+
+Card Serial: T-02
+
+Title: Customer Login
+
+User Story:
+
+As a customer, I want to log in to my account so that I can access my profile and manage service bookings.
+
+
+
+Acceptance Criteria:
+
+
+
+Customer can enter registered email and password.
+
+
+
+The system validates the login information.
+
+
+
+Correct information opens the customer dashboard.
+
+
+
+Incorrect information shows an error message.
+
+
+
+\## T-02: Customer Login
+
+
+
+This feature allows registered customers to log in using their email and password, access their profile, and manage service bookings.
+
